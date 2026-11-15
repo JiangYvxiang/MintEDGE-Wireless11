@@ -75,7 +75,7 @@ Make sure the `sumo` binary is on your `PATH`:
 which sumo
 sumo --version
 ```
-If `sumo --version` prints a version number (e.g. `1.24.0`), you’re good.
+If `sumo --version` prints a version number above 1.28.0, you're good.
 
 ### 2. Windows and MacOS installation using Docker
 
