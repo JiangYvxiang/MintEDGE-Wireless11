@@ -3,9 +3,6 @@
   <img src="https://github.com/user-attachments/assets/d12fb693-06be-40d3-99a5-e8ed53d0a451#gh-dark-mode-only" />
 </p>
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![GitHub](https://img.shields.io/github/license/blasf1/MintEDGE)
-![GitHub repo size](https://img.shields.io/github/repo-size/blasf1/MintEDGE)
 
 ## What is MintEDGE?
 
@@ -47,7 +44,7 @@ There are two main ways to run MintEDGE:
 #### 1.1 Clone the repository:
 
 ```bash
-git clone https://github.com/blasf1/MintEDGE.git
+git clone https://codeberg.org/blasf1/MintEDGE.git
 cd MintEDGE
 ```
 
@@ -85,7 +82,7 @@ If `sumo --version` prints a version number (e.g. `1.24.0`), you’re good.
 #### 2.1 Clone the repository:
 
 ```bash
-git clone https://github.com/blasf1/MintEDGE.git
+git clone https://codeberg.org/blasf1/MintEDGE.git
 cd MintEDGE
 ```
 
@@ -384,7 +381,7 @@ Contributions are welcome.
   - why you changed it,
   - how you verified it (commands / scenarios).
 
-That’s it. Standard GitHub fork/branch/PR workflow applies.
+That’s it. Standard Git fork/branch/PR workflow applies.
 
 ## References
 
