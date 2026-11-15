@@ -67,8 +67,10 @@ pip install -r requirements.txt
 #### 1.4 Install SUMO and its dependencies
 On Debian/Ubuntu:
 ```bash
-sudo apt-get update
-sudo apt-get install -y sumo sumo-tools sumo-doc
+sudo apt install -y software-properties-common
+sudo add-apt-repository ppa:sumo/stable
+sudo apt update
+sudo apt install -y sumo sumo-tools
 ```
 Make sure the `sumo` binary is on your `PATH`:
 ```bash
