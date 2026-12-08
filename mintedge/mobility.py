@@ -70,9 +70,9 @@ class MobilityManager:
         self.users_sliding_window = []
         self._initialize_sliding_window()
 
-    def __del__(self):
-        # Mobility finished
-        libsumo.close()
+    # def __del__(self):
+    #     # Mobility finished
+    #     libsumo.close()
 
     def _launch_sumo(self):
         """

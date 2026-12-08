@@ -68,7 +68,7 @@ class Simulation:
                     settings.NORTH, settings.SOUTH, settings.EAST, settings.WEST
                 )
 
-    def run(self):
+    def run(self, strategy):
         """
         Runs the simulation by setting up the environment, creating the
         infrastructure, and running the orchestrator.
@@ -87,19 +87,22 @@ class Simulation:
         if settings.PLOT_SCENARIO:
             self.plot_scenario(infr)
         orch = mintedge.Orchestrator(
-            infr, mobility_manager, env, Path(self.output_file)
+            infr, mobility_manager, env, Path(self.output_file), strategy
         )
         env.process(mobility_manager.run(env, infr))
         env.process(orch.run(env))
 
         #  Run simulation
         print("Running simulation...")
-        for until in trange(
-            1,
-            self.sim_time + 2,
-            bar_format="{l_bar}{bar}| [{elapsed}<{remaining}, {rate_fmt}{postfix}]",
-        ):
-            env.run(until=until)
+        try:
+            for until in trange(
+                1,
+                self.sim_time + 2,
+                bar_format="{l_bar}{bar}| [{elapsed}<{remaining}, {rate_fmt}{postfix}]",
+            ):
+                env.run(until=until)
+        finally:
+            libsumo.close()
 
     def _set_seed(self, seed):
         """

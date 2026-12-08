@@ -184,8 +184,8 @@ class AllocationStrategy:
         Returns:
             float: The delay in the transport of the request to the server.
         """
-        t_u = src.get_delay(serv.input_size)  # RAN delay
-        t_d = src.get_delay(serv.output_size)  # RAN delay output
+        t_u = src.get_delay(serv.input_size)  # type: ignore # RAN delay
+        t_d = src.get_delay(serv.output_size)  # type: ignore # RAN delay output
         t_r = self.infr.get_path_delay(src, dst, serv)  # Backhaul
         t_o = self.infr.get_path_out_delay(dst, src, serv)  # Backhaul output
         return t_u + t_r + t_d + t_o
@@ -259,9 +259,9 @@ class AllocationStrategy:
         cand_servers = []
 
         # Get all paths from bsi to all other base stations.
-        cand_paths = {k: v for k, v in self.infr.paths.items() if k[0] is src.name}
+        cand_paths = {k: v for k, v in self.infr.paths.items() if k[0] == src.name}
         # Get the RAN delay
-        t_u = src.get_delay(serv.input_size)
+        t_u = src.get_delay(serv.input_size) # type: ignore
         # Get BSs with a server and within the delay budget
         for path in cand_paths:
             dst = self.infr.bss[path[1]]

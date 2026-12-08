@@ -11,6 +11,7 @@ from simpy.core import Environment
 import settings
 from mintedge import (
     AllocationStrategy,
+    GreedyDelayStrategy,
     EnergyMeter,
     IdealPredictor,
     Infrastructure,
@@ -43,12 +44,18 @@ class Orchestrator:
         mob_mngr: MobilityManager,
         env: Environment,
         results_path: Path,
+        strategy
     ):
         """Orchestrator responsible for allocating resources on the infrastructure
         Args:
             infr (Infrastructure): The infrastructure managed by the orchestrator
             mob_mngr (MobilityManager): The mobility manager for access to user info
         """
+        Strategies = {
+            'default':AllocationStrategy(infr),
+            'greedy-dst': GreedyDelayStrategy(infr)
+        }
+
         self.infr = infr
         self.mobility_manager = mob_mngr
         self.env = env
@@ -57,7 +64,11 @@ class Orchestrator:
         self.alloc_mat = self.initialize_allocation_matrix()
         self.demand_mat = self.initialize_demand_matrix()
         self.predictor = IdealPredictor(infr, mob_mngr, env)
-        self.alloc_strategy = AllocationStrategy(infr)
+        if strategy not in Strategies:
+            raise ValueError(
+                f"Unknown strategy: '{strategy}'. Valid options are: {list(Strategies.keys())}"
+            )
+        self.alloc_strategy = Strategies[strategy]
 
         # KPI related
         self.kpis = self._initialize_measurements()
