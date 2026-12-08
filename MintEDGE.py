@@ -36,7 +36,7 @@ if __name__ == "__main__":
         start_time = time.time()
         current_seed = seed + i 
         output = output_dir / f"{strategy}_seed{current_seed}.csv"
-        sim = mintedge.Simulation(sim_time, str(output), seed)
+        sim = mintedge.Simulation(sim_time, str(output), current_seed)
         sim.run(strategy)
 
         # Record the end time
