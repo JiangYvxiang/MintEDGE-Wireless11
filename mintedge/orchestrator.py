@@ -11,6 +11,7 @@ from simpy.core import Environment
 import settings
 from mintedge import (
     AllocationStrategy,
+    EnergyConsolidationStrategy,
     GreedyDelayStrategy,
     EnergyMeter,
     IdealPredictor,
@@ -53,7 +54,8 @@ class Orchestrator:
         """
         Strategies = {
             'default':AllocationStrategy(infr),
-            'greedy-dst': GreedyDelayStrategy(infr)
+            'greedy-dst': GreedyDelayStrategy(infr),
+            'energy-consolidation': EnergyConsolidationStrategy(infr),
         }
 
         self.infr = infr

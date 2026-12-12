@@ -8,7 +8,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
 
     parser.add_argument(
-        "--strategy", choices=["default", "greedy-dst"], default="default",
+        "--strategy",
+        choices=["default", "greedy-dst", "energy-consolidation"],
+        default="default",
     )
     parser.add_argument(
         "--running-times", required = True, help = "run the test multiple times with different random numbers"

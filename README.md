@@ -114,8 +114,8 @@ Or, if you are using the Docker way:
 docker run --rm -v "$PWD:/app" mintedge \
   python MintEDGE.py --strategy default --running-times 3 --simulation-time 3600 --seed 1 --output results
 ```
-After the run, you should see `results.csv` (or whatever name you chose) appear in your MintEDGE folder on the host.
-You can adjust the simulation time, the seed and the output file in the command line. This facilitates launching multiple simulations simultaneously in distributed environments, e.g. a cluster with SLURM scheduler. More advanced settings about your scenario can be adjusted in the `settings.py` file
+`--output` is a results directory. Each run creates a separate CSV named `<strategy>_seed<seed>.csv`, for example `results/energy-consolidation_seed1.csv`. The seed is incremented after every run.
+Use `--strategy energy-consolidation` to minimize estimated server idle, compute, and backhaul energy by consolidating work on fewer active servers. The strategy, number of runs, simulation time, seed, and output directory can all be adjusted on the command line. More advanced scenario and strategy settings are in `settings.py`.
 
 ### Cache
 When generating a SUMO network file this is stored in the `maps` folder within the current working directory. The OSM file used for the generation is also cached in this directory. To clear the cache you can just delete this folder.

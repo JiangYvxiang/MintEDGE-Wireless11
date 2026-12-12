@@ -12,6 +12,7 @@ from .infrastructure import Infrastructure, EdgeServer, BaseStation, Link
 from .demand_predictor import IdealPredictor
 from .allocation_strategy import AllocationStrategy
 from .greedy_delay_strategy import GreedyDelayStrategy
+from .energy_consolidation_strategy import EnergyConsolidationStrategy
 from .orchestrator import Orchestrator
 from .simulation import Simulation
 

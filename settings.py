@@ -78,6 +78,13 @@ MAX_LINK_CAPACITY = 10e9  # 10 Gbps
 """EDGE SERVERS"""
 SHARE_OF_SERVERS = 0.5
 
+# Energy-consolidation strategy.  The strategy estimates the cost of enabling
+# a server over this horizon; match it to the allocation interval by default.
+ENERGY_CONSOLIDATION_HORIZON = ORCHESTRATOR_INTERVAL  # seconds
+ENERGY_CONSOLIDATION_IDLE_WEIGHT = 1.0
+ENERGY_CONSOLIDATION_NETWORK_WEIGHT = 1.0
+ENERGY_CONSOLIDATION_COMPUTE_WEIGHT = 1.0
+
 SERVERS = [
     # {  # HP ProLiant DL560 Gen11 Intel Xeon Platinum 8490H 1.90 GHz
     #     "MAX_POWER": 1280,
