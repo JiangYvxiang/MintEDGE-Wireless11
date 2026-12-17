@@ -79,7 +79,7 @@ class MobilityManager:
         Launches the SUMO simulator with the given configuration.
         """
         # Leverage sumo for mobility
-        from mintedge import SIMULATION_TIME as sim_time
+        from mintedge import SEED, SIMULATION_TIME as sim_time
 
         libsumo.start(
             [
@@ -102,7 +102,8 @@ class MobilityManager:
                 "--device.rerouting.threads",
                 str(multiprocessing.cpu_count()),
                 "--step-method.ballistic",
-                "--random",
+                "--seed",
+                str(SEED),
             ]
         )
 
@@ -207,7 +208,7 @@ class MobilityManager:
 class RandomMobilityManager(MobilityManager):
     def _launch_sumo(self):
         # Leverage sumo for mobility
-        from mintedge import SIMULATION_TIME as sim_time
+        from mintedge import SEED, SIMULATION_TIME as sim_time
 
         libsumo.start(
             [
@@ -228,7 +229,8 @@ class RandomMobilityManager(MobilityManager):
                 "--device.rerouting.threads",
                 str(multiprocessing.cpu_count()),
                 "--step-method.ballistic",
-                "--random",
+                "--seed",
+                str(SEED),
             ]
         )
 

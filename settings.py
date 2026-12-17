@@ -77,6 +77,10 @@ MAX_LINK_CAPACITY = 10e9  # 10 Gbps
 
 """EDGE SERVERS"""
 SHARE_OF_SERVERS = 0.5
+# ``central`` selects the most central BSs; ``random`` samples a reproducible
+# alternative set of BSs using SERVER_PLACEMENT_SEED.
+SERVER_PLACEMENT = "central"
+SERVER_PLACEMENT_SEED = None
 
 # Energy-consolidation strategy.  The strategy estimates the cost of enabling
 # a server over this horizon; match it to the allocation interval by default.

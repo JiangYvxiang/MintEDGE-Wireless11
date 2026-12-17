@@ -1,0 +1,662 @@
+{
+  "simulation_time_seconds": 300,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "strategies": [
+    "default",
+    "energy-consolidation"
+  ],
+  "scenarios": [
+    {
+      "scenario": "eindhoven-default-central",
+      "city": "eindhoven",
+      "bounds": {
+        "north": 51.475,
+        "south": 51.405,
+        "east": 5.505,
+        "west": 5.405
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/eindhoven-default-central/default/default_seed1.csv"
+    },
+    {
+      "scenario": "eindhoven-default-central",
+      "city": "eindhoven",
+      "bounds": {
+        "north": 51.475,
+        "south": 51.405,
+        "east": 5.505,
+        "west": 5.405
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/eindhoven-default-central/energy-consolidation/energy-consolidation_seed1.csv"
+    },
+    {
+      "scenario": "eindhoven-default-central",
+      "city": "eindhoven",
+      "bounds": {
+        "north": 51.475,
+        "south": 51.405,
+        "east": 5.505,
+        "west": 5.405
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/eindhoven-default-central/default/default_seed2.csv"
+    },
+    {
+      "scenario": "eindhoven-default-central",
+      "city": "eindhoven",
+      "bounds": {
+        "north": 51.475,
+        "south": 51.405,
+        "east": 5.505,
+        "west": 5.405
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/eindhoven-default-central/energy-consolidation/energy-consolidation_seed2.csv"
+    },
+    {
+      "scenario": "eindhoven-default-central",
+      "city": "eindhoven",
+      "bounds": {
+        "north": 51.475,
+        "south": 51.405,
+        "east": 5.505,
+        "west": 5.405
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/eindhoven-default-central/default/default_seed3.csv"
+    },
+    {
+      "scenario": "eindhoven-default-central",
+      "city": "eindhoven",
+      "bounds": {
+        "north": 51.475,
+        "south": 51.405,
+        "east": 5.505,
+        "west": 5.405
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/eindhoven-default-central/energy-consolidation/energy-consolidation_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-default-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-default-central/default/default_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-default-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-default-central/energy-consolidation/energy-consolidation_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-default-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-default-central/default/default_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-default-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-default-central/energy-consolidation/energy-consolidation_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-default-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-default-central/default/default_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-default-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-default-central/energy-consolidation/energy-consolidation_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-default-random",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "random",
+      "strategy": "default",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-default-random/default/default_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-default-random",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "random",
+      "strategy": "energy-consolidation",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-default-random/energy-consolidation/energy-consolidation_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-default-random",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "random",
+      "strategy": "default",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-default-random/default/default_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-default-random",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "random",
+      "strategy": "energy-consolidation",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-default-random/energy-consolidation/energy-consolidation_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-default-random",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "random",
+      "strategy": "default",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-default-random/default/default_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-default-random",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "random",
+      "strategy": "energy-consolidation",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-default-random/energy-consolidation/energy-consolidation_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-high-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 5000,
+      "people": 1000,
+      "stationary": 200,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-high-central/default/default_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-high-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 5000,
+      "people": 1000,
+      "stationary": 200,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-high-central/energy-consolidation/energy-consolidation_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-high-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 5000,
+      "people": 1000,
+      "stationary": 200,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-high-central/default/default_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-high-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 5000,
+      "people": 1000,
+      "stationary": 200,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-high-central/energy-consolidation/energy-consolidation_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-high-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 5000,
+      "people": 1000,
+      "stationary": 200,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-high-central/default/default_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-high-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 5000,
+      "people": 1000,
+      "stationary": 200,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-high-central/energy-consolidation/energy-consolidation_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-low-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 1000,
+      "people": 200,
+      "stationary": 40,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-low-central/default/default_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-low-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 1000,
+      "people": 200,
+      "stationary": 40,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/maastricht-low-central/energy-consolidation/energy-consolidation_seed1.csv"
+    },
+    {
+      "scenario": "maastricht-low-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 1000,
+      "people": 200,
+      "stationary": 40,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-low-central/default/default_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-low-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 1000,
+      "people": 200,
+      "stationary": 40,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/maastricht-low-central/energy-consolidation/energy-consolidation_seed2.csv"
+    },
+    {
+      "scenario": "maastricht-low-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 1000,
+      "people": 200,
+      "stationary": 40,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-low-central/default/default_seed3.csv"
+    },
+    {
+      "scenario": "maastricht-low-central",
+      "city": "maastricht",
+      "bounds": {
+        "north": 50.8695,
+        "south": 50.8303,
+        "east": 5.7417,
+        "west": 5.6415
+      },
+      "cars": 1000,
+      "people": 200,
+      "stationary": 40,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/maastricht-low-central/energy-consolidation/energy-consolidation_seed3.csv"
+    },
+    {
+      "scenario": "rotterdam-default-central",
+      "city": "rotterdam",
+      "bounds": {
+        "north": 51.955,
+        "south": 51.86,
+        "east": 4.57,
+        "west": 4.39
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/rotterdam-default-central/default/default_seed1.csv"
+    },
+    {
+      "scenario": "rotterdam-default-central",
+      "city": "rotterdam",
+      "bounds": {
+        "north": 51.955,
+        "south": 51.86,
+        "east": 4.57,
+        "west": 4.39
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 1,
+      "output": "experiments/results/multi_scenario/rotterdam-default-central/energy-consolidation/energy-consolidation_seed1.csv"
+    },
+    {
+      "scenario": "rotterdam-default-central",
+      "city": "rotterdam",
+      "bounds": {
+        "north": 51.955,
+        "south": 51.86,
+        "east": 4.57,
+        "west": 4.39
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/rotterdam-default-central/default/default_seed2.csv"
+    },
+    {
+      "scenario": "rotterdam-default-central",
+      "city": "rotterdam",
+      "bounds": {
+        "north": 51.955,
+        "south": 51.86,
+        "east": 4.57,
+        "west": 4.39
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 2,
+      "output": "experiments/results/multi_scenario/rotterdam-default-central/energy-consolidation/energy-consolidation_seed2.csv"
+    },
+    {
+      "scenario": "rotterdam-default-central",
+      "city": "rotterdam",
+      "bounds": {
+        "north": 51.955,
+        "south": 51.86,
+        "east": 4.57,
+        "west": 4.39
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "default",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/rotterdam-default-central/default/default_seed3.csv"
+    },
+    {
+      "scenario": "rotterdam-default-central",
+      "city": "rotterdam",
+      "bounds": {
+        "north": 51.955,
+        "south": 51.86,
+        "east": 4.57,
+        "west": 4.39
+      },
+      "cars": 2500,
+      "people": 500,
+      "stationary": 100,
+      "server_share": 0.5,
+      "server_placement": "central",
+      "strategy": "energy-consolidation",
+      "seed": 3,
+      "output": "experiments/results/multi_scenario/rotterdam-default-central/energy-consolidation/energy-consolidation_seed3.csv"
+    }
+  ]
+}

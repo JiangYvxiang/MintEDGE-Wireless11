@@ -425,6 +425,34 @@ class Simulation:
 
         return infr
 
+    def random_server_placement(self, env, infr, k):
+        """Place servers on a reproducible random subset of base stations.
+
+        This is used only for deployment-sensitivity experiments.  A separate
+        RNG keeps the placement choice independent from demand and mobility.
+        """
+        placement_seed = settings.SERVER_PLACEMENT_SEED
+        if placement_seed is None:
+            placement_seed = self.seed
+        rng = np.random.default_rng(placement_seed)
+        nodes = list(infr.nxgraph.nodes)
+        selected_nodes = rng.choice(nodes, size=min(k, len(nodes)), replace=False)
+        num_server_types = len(settings.SERVERS)
+
+        for i, node in enumerate(selected_nodes):
+            ser_set = settings.SERVERS[i % num_server_types]
+            node.set_edge_server(
+                mintedge.EdgeServer(
+                    env,
+                    node.name,
+                    ser_set["MAX_CAPACITY"],
+                    idle_power=ser_set["IDLE_POWER"],
+                    max_power=ser_set["MAX_POWER"],
+                    boot_time=ser_set["BOOT_TIME"],
+                )
+            )
+        return infr
+
     def create_infrastructure(self, env: Environment) -> mintedge.Infrastructure:
         """
         Create the infrastructure for the simulation.
@@ -482,7 +510,14 @@ class Simulation:
         # Place the servers
         k = int(len(infr.bss) * settings.SHARE_OF_SERVERS)
 
-        infr = self.deterministic_server_placement(env, infr, k)
+        if settings.SERVER_PLACEMENT == "central":
+            infr = self.deterministic_server_placement(env, infr, k)
+        elif settings.SERVER_PLACEMENT == "random":
+            infr = self.random_server_placement(env, infr, k)
+        else:
+            raise MintEDGESettingsError(
+                "SERVER_PLACEMENT must be either 'central' or 'random'"
+            )
 
         infr.find_all_paths()
         del df
